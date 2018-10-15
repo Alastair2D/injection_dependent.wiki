@@ -1,6 +1,7 @@
 - Learn React Native
-- Learn React Native testing framework
+- Learn React Native testing framework (Jest and Enzyme)
 - Create something useful
 - Improve quality of life
 - [MVP](https://github.com/Alastair2D/injection_dependent#user-stories) by Wednesday evening
 - Further features if possible 
+- How do we plan to work together: sprint planning session, stand up, retro, pair-Programming, communicate about blockers as soon as possible
