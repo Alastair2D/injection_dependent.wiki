@@ -2,5 +2,5 @@
 - Learn React Native testing framework
 - Create something useful
 - Improve quality of life
-- MVP by Wednesday evening
+- [MVP](https://github.com/Alastair2D/injection_dependent#user-stories) by Wednesday evening
 - Further features if possible 
