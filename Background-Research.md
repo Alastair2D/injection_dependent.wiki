@@ -9,3 +9,21 @@ What problem are we trying to solve? / How is this app going to help T1 diabetic
 **Glookoo**:
 **Diabetes Tracker**:
 **FreeStyle Librelink 2**:
+
+## Survey Questions
+Would you find an app to help track injection sites useful?
+Do you already use an app to help you manage your diabetes? If so, which?
+
+Please rank the following features in usefulness out of 5:
+
+Ability to track previous injection sites and suggest next site.
+Site suggestion to be specific to time of day, carbohydrate levels or other.
+Track type of medication, eg long or short acting insulin.
+Track dosage you've used.
+Ability to sync/share data with third parties, eg a doctor.
+Sugar/carbohydrate level tracking and graph.
+Emergency shoutout to other app users, eg you've lost your insulin.
+Dosage suggestions based on activity or meals.
+
+Would you like reminders for when to inject?
+Would you go to assist another nearby user if they used an Emergency shoutout feature?
