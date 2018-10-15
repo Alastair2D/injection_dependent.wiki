@@ -7,7 +7,7 @@ At the top level, add the jest config instructions.
     "preset": "react-native",  
     "testEnvironment": "jsdom",  
     "setupFiles": [  
-      "./__test__/setupTests.js"  
+      "./\_\_test\_\_/setupTests.js"  
     ],  
     "verbose": true  
   },
