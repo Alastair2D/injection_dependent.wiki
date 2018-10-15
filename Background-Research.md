@@ -1,19 +1,45 @@
-### What is Type 1 Diabetes?
+### What is Type 1 Diabetes?  An autoimmune disease where a person's pancreas doesn't produce insulin—a hormone needed to convert food into energy. It is a major public health problem that is approaching epidemic proportions globally.  
 
-What problem are we trying to solve? / How is this app going to help T1 diabetics manage the condition?
+### What problem are we trying to solve? / How is this app going to help T1 diabetics manage the condition?
 
-## Existing Apps
+A new study’s results suggest that diabetes is now the third leading cause of death in the United States and the prevalence of diabetes has been going up quickly all throughout the world. 
+
+And in the UK, it is currently estimated that about £10bn is spent by the NHS on diabetes - that is 10% of the NHS budget.  £192m/week.  Total cost forecast to be £40bn/y by 2035.  One in seven hospital beds occupied by someone who has diabetes.  In addition, at least 155 million children worldwide are overweight or obese. A diabetes epidemic is underway. 
+
+Diabetes self-management education (DSME) training has shown to improve glucose control and reduce pressure on the NHS and increase wellbeing.
+
+
+### Existing Apps
 
 **mySugr**: Diabetes Tracker Log - meals, blood sugars, activity. Blood sugar and HbA1c at a glance
+
+Diabetes sufferers who use glucose meters to analyse their blood sugar levels can automatically upload data via a Bluetooth connection to their smartphones. From there, the information can be shared usually via email with doctors.
+
+** APP FEATURES **
++ Easy and personalized logging screen (diet, meds, carbs intake, meals, blood glucose levels and more) with clear blood sugar level graphs;
++ Estimated HbA1c at a glance, no more surprises;
++ Motivating challenges and feedback to help cope
++ Daily, weekly and monthly medical analysis;
++ Detailed reports to bring (or send) to your doctor; 
++ Secure data backup and registered medical device (built with regulatory compliance, quality and safety).
+
+** INTEGRATIONS **
++ Steps, activity, blood pressure, CGM data, weight, and more are available via Apple Health®;
+
+** PRO FEATURES **
++ Smart search: find places, meals, activities..;
++ Insulin Calculator (EU only): calculate your insulin dose, corrections and meal shots. Faster, easier and smarter;
++ PDF & Excel reports: save or print all your data for you or your doctor;
++ Blood glucose reminders: you won’t forget to check and log;
++ Meal photos: snap your meals to improve your carb counting;
++ Basal rates for pump users.
+
 **Glucose Wiz** - Blood sugar log & medication tracker
-**Glookoo**:
-**Diabetes Tracker**:
-**FreeStyle Librelink 2**:
+**FreeStyle Librelink 2**: Comes with kit which checks blood sugar levels. 
 
 ## Survey Questions
 1. Would you find an app to help track injection sites useful?
 2. Do you already use an app to help you manage your diabetes? If so, which?
-
 3. Please rank the following features in usefulness out of 5:
 
 - Ability to track previous injection sites and suggest next site.
