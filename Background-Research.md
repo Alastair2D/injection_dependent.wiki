@@ -18,6 +18,7 @@ What problem are we trying to solve? / How is this app going to help T1 diabetic
 
 - Ability to track previous injection sites and suggest next site.
 - Dividing sites down into smaller "sub-sites".
+- Ability to set site preferences, eg never arms
 - Site suggestion to be specific to time of day, carbohydrate levels or other.
 - Track type of medication, eg long or short acting insulin.
 - Track dosage you've used.
