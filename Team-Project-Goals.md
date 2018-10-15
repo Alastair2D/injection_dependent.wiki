@@ -1,6 +1,6 @@
 - Learn React Native
 - Learn React Native testing framework
 - Create something useful
-- Save a life / lives
+- Improve quality of life
 - MVP by Wednesday evening
 - Further features if possible 
