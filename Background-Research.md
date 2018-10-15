@@ -2,7 +2,7 @@
 
 What problem are we trying to solve? / How is this app going to help T1 diabetics manage the condition?
 
-## Exiting Apps
+## Existing Apps
 
 **mySugr**: Diabetes Tracker Log - meals, blood sugars, activity. Blood sugar and HbA1c at a glance
 **Glucose Wiz** - Blood sugar log & medication tracker
@@ -17,6 +17,7 @@ What problem are we trying to solve? / How is this app going to help T1 diabetic
 3. Please rank the following features in usefulness out of 5:
 
 - Ability to track previous injection sites and suggest next site.
+- Dividing sites down into smaller "sub-sites".
 - Site suggestion to be specific to time of day, carbohydrate levels or other.
 - Track type of medication, eg long or short acting insulin.
 - Track dosage you've used.
