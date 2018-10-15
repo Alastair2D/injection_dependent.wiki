@@ -1,0 +1,4 @@
+- Text based.
+- Suggests next site for you as to rotate through all sites once.
+- Shows the previous site. 
+- Settings page, as to omit certain sites if desired.
