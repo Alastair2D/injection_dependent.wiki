@@ -1,6 +1,6 @@
 ### What is Type 1 Diabetes? 
 
-An autoimmune disease where a person's pancreas doesn't produce insulin—a hormone needed to convert food into energy. It is a major public health problem that is approaching epidemic proportions globally.  
+An autoimmune disease where a person's pancreas doesn't produce insulin—a hormone needed to convert food into energy. It is a major public health problem that is approaching epidemic proportions globally.  Diabetes self-management education (DSME) training has shown to improve glucose control.   
 
 According to the WHO, around 1.6 million people worldwide died due to diabetes in 2016. It is estimated that 425 million people are living with diabetes all over the world. By 2045, projections show this number rising to some 629 million diabetics globally.   
 
@@ -9,10 +9,8 @@ Current cost to public: £192m/week.  Total cost forecast to be £40bn/y by 2035
 
 Mental health: the emotional well being of diabetics - particularly chidlren - is vulnerable and they are twice as likely to suffer from depression and for longer periods - coming to terms with the diagnosis, side effects of medication, dealing with daily responsibilities of self-managing. 
 
-Diabetes self-management education (DSME) training has shown to improve glucose control and, implemented effectively, we believe this could help
-
-
-What problem are we trying to solve? / How is this app going to help T1 diabetics manage the condition?
+Ideas for how this app could help (T1) diabetics manage the condition?
+* Focus on children and newly diagnosed. * Simplicity of use.  * Mental wellbeing support * Emergency support
 
 
 ### Existing Apps
