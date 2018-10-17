@@ -1,5 +1,5 @@
 
-Expo is the easiest way to start building a new React Native application. It allows you to start a project without installing or configuring any tools to build native code - no Xcode or AndroidStudio installation required (with some mild disclaimers).
+[Expo](https://expo.io/) is the easiest way to start building a new React Native application. It allows you to start a project without installing or configuring any tools to build native code - no Xcode or AndroidStudio installation required (with some mild disclaimers).
 
 ```
 $ npm install -g expo-cli
