@@ -8,7 +8,7 @@ $ cd AwesomeProject
 $ npm start 
 ```
 
-Running 'npm start' runs the 'expo start' script set in package.json file[INSERT IMAGE OF THE START SCRIPTS]. This runs a command line interface (cli) which gives you options on how to run the app ('i' for iOS, 'a' for Android on simulators).
+Running 'npm start' runs the 'expo start' script set in [the package.json file]() . This runs a command line interface (cli) which gives you options on how to run the app ('i' for iOS, 'a' for Android on simulators).
 
 ## Running your React Native App on a Device
 
