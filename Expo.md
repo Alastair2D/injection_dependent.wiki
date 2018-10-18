@@ -16,7 +16,7 @@ Install the Expo client app on your iOS or Android phone and connect to the same
 
 ## Issues with Expo
 
-Alastair and James had issues with Expo on their machines - after initially running fine, an error would cause Expo to stop and subsequently error upon further attempts at 'npm start'. (see below) 
+Alastair and James had issues with Expo on their machines - after initially running fine, an error would cause Expo to stop and subsequently error (see below) upon further attempts at 'npm start'.  
 
  [[https://github.com/alastair2D/injection_dependent/blob/development/images/elifecycle_error_screenshot.png]]
 
